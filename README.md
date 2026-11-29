@@ -1,32 +1,44 @@
-# Belboy47
+# Sina Saei
 
-I use small projects to study networking and systems programming, from adaptive bitrate streaming to socket protocols and C++ concurrency. My other projects explore .NET application design, React and game development.
+I'm a self-taught software developer with a focus on computer networking, systems programming and multimedia streaming. I'm interested in how software behaves under real network conditions, especially how adaptive streaming systems respond to changing bandwidth and competing traffic.
 
-## Featured projects
+My current work explores adaptive bitrate (ABR) streaming, experimental network performance evaluation and C++ networking. This portfolio also documents my progression through concurrency, application architecture, frontend development and game programming.
 
-- Adaptive bitrate streaming research. [Video Streaming Project](https://github.com/Belboy47/video-streaming-project)
-- Concurrent Winsock chat with newline-delimited messages and shared-state synchronization. [C++ TCP Chat](https://github.com/Belboy47/cpp-tcp-chat)
-- C++20 worker pool experiment with a bounded queue, condition variables and worker lifecycle management. [C++ Thread Pool](https://github.com/Belboy47/cpp-thread-pool)
-- Course-guided, source-only Winsock TCP server excerpt covering connection handling, `select` and message framing. [C++ TCP Server Library](https://github.com/Belboy47/cpp-tcp-server-library)
-- HTTP learning prototypes using raw Winsock and cpp-httplib. [C++ HTTP Server Experiments](https://github.com/Belboy47/cpp-http-server-experiments)
-- C++20 and SFML brick-breaker prototype focused on the game loop and collision response. [SFML Breakout](https://github.com/Belboy47/cpp-sfml-breakout)
+## Research and systems programming
 
-## Application and console exercises
+| Project | Focus |
+| --- | --- |
+| [Adaptive Bitrate Streaming](https://github.com/Belboy47/video-streaming-project) | Custom video player, adaptive bitrate strategies and network performance experiments |
+| [C++ TCP Chat](https://github.com/Belboy47/cpp-tcp-chat) | Concurrent TCP clients, message framing and thread synchronization |
+| [C++ Thread Pool](https://github.com/Belboy47/cpp-thread-pool) | Bounded queues, worker threads and condition variables |
+| [C++ TCP Server Library](https://github.com/Belboy47/cpp-tcp-server-library) | Course-guided Winsock server source excerpt exploring connection management and framing |
+| [C++ HTTP Server Experiments](https://github.com/Belboy47/cpp-http-server-experiments) | Raw Winsock and cpp-httplib learning prototypes |
 
-- Service contracts and lifetimes in ASP.NET Core with Autofac. [Dependency Injection Demo](https://github.com/Belboy47/aspnet-dependency-injection-demo)
-- Introductory React and Vite project covering JSX, components and CSS. [ReactFacts](https://github.com/Belboy47/ReactFacts)
-- C++17 extension-based file copying with filename collision handling. [File Organizer](https://github.com/Belboy47/File-orgnizer)
-- Windows C++ task manager with plaintext persistence. [To-Do List CLI](https://github.com/Belboy47/ToDoList-CLI)
+## Application development
 
-## Games and graphics
+| Project | Focus |
+| --- | --- |
+| [ASP.NET Dependency Injection Demo](https://github.com/Belboy47/aspnet-dependency-injection-demo) | Service contracts, dependency injection and lifetimes |
+| [ReactFacts](https://github.com/Belboy47/ReactFacts) | React components, JSX and CSS |
+| [File Organizer](https://github.com/Belboy47/File-orgnizer) | C++17 filesystem operations and filename collision handling |
+| [To-Do List CLI](https://github.com/Belboy47/ToDoList-CLI) | C++ classes, console interaction and persistent storage |
 
-- Randomized rectangle movement and pairwise collision detection in SFML. [SFML Rectangle Collision Demo](https://github.com/Belboy47/SFML-Rectangle-Collision-Demo)
-- Paddle control, a predictive opponent and scoring in SFML. [SFML Pong](https://github.com/Belboy47/cpp-sfml-pong)
-- Randomized grids, keyboard input and game state in a Windows console. [C++ Console Grid Game](https://github.com/Belboy47/cpp-console-grid-game)
+## Graphics and game programming
 
-## Unreal Engine coursework
+| Project | Focus |
+| --- | --- |
+| [SFML Breakout](https://github.com/Belboy47/cpp-sfml-breakout) | Game loops, paddle control and collision response |
+| [SFML Rectangle Collision Demo](https://github.com/Belboy47/SFML-Rectangle-Collision-Demo) | Randomized movement and pairwise collision detection |
+| [SFML Pong](https://github.com/Belboy47/cpp-sfml-pong) | Predictive opponent, paddle movement and scoring |
+| [C++ Console Grid Game](https://github.com/Belboy47/cpp-console-grid-game) | Randomized grids, keyboard input and game state |
+| [Unreal BattleBlaster](https://github.com/Belboy47/unreal-battleblaster) | Tutorial-guided C++ gameplay: damage, enemy fire and round progression |
+| [Unreal Dungeon Escape](https://github.com/Belboy47/unreal-dungeon-escape) | Tutorial-guided C++ gameplay: locks, triggers and reusable movers |
 
-These tutorial-guided C++ repositories are source-only coursework excerpts.
+## Technical interests
 
-- Tank gameplay with damage, enemy fire and round progression. [BattleBlaster](https://github.com/Belboy47/unreal-battleblaster)
-- Puzzle interactions with locks, pressure plates and reusable movers. [Dungeon Escape](https://github.com/Belboy47/unreal-dungeon-escape)
+- Computer networks, TCP/IP and socket programming
+- Multimedia systems, adaptive streaming and network performance
+- C++, JavaScript, React, C# and .NET
+- Linux, concurrency and software architecture
+
+Many of these repositories preserve earlier learning experiments, including unfinished prototypes and source-only coursework. Their READMEs describe implementation scope, attribution and known limitations.
