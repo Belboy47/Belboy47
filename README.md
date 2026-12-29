@@ -1,30 +1,32 @@
 # Sina Saei
 
-I'm a self-taught software developer working on AI-assisted automation, computer networking and systems software. I'm preparing for graduate study in software engineering, with a particular interest in how people work with AI.
+I’m a self-taught software developer working on remote automation and computer networking. I run Linux servers and often need to connect two machines, test the link and diagnose failures.
 
-I use AI assistants to manage Linux servers and run experiments from my Windows workstation. As I delegate more of the implementation, I spend more time designing systems and checking the results. That shift has shaped the question I want to study: **How can people delegate complex computer tasks while still understanding what changed and knowing when to intervene?**
+I build tools that let me delegate that work to different AI assistants without setting up each machine again. The question I want to study in graduate school comes from troubleshooting interrupted sessions.
+
+**When a server loses its connection before replying, how can the next operator or assistant tell whether the job ran?**
 
 ## Selected projects
 
-### [Better Remote Commander (BRC)](https://github.com/Belboy47/better-remote-commander)
+### [Seamless Modular Hub](https://github.com/Belboy47/seamless-modular-hub)
 
-BRC connects AI assistants to Windows and Linux machines through a self-hosted Model Context Protocol (MCP) relay. I use it to inspect running services, coordinate coding tasks and troubleshoot network problems across machines.
+I designed SMH as a self-hosted bridge between AI assistants and paired computers. It uses the Model Context Protocol (MCP) so different assistants can work with the same devices, each with its own permissions. The human or external assistant chooses the task. The hub checks access and routes the request.
 
-One issue I worked on was a reconnect loop caused by two agents competing for the same device identity. My work on [v3.1.4](https://github.com/Belboy47/better-remote-commander/releases/tag/v3.1.4) included per-device locking, recovery from stale locks and a retry delay that resets only after the connection stays stable.
+I use AI coding tools to develop and test this Rust prototype. Two tests illustrate the recovery problem. One [drops a connection during a request](https://github.com/Belboy47/seamless-modular-hub/blob/main/server/tests/session_recovery.rs) and checks that the hub reports uncertainty without replaying it. The other [retries a background job](https://github.com/Belboy47/seamless-modular-hub/blob/main/plugins/terminal/tests/jobs_e2e.rs) and checks that the same request key returns the existing job ID.
 
-### [Adaptive Bitrate Streaming](https://github.com/Belboy47/video-streaming-project)
+### [Adaptive bitrate streaming](https://github.com/Belboy47/video-streaming-project)
 
-I built a React video player, a C++ server and a Linux test environment to study how competing traffic affects playback. I tested the player alongside a second streaming client and replayed browser traffic, measuring time at each quality level, startup delay and stalls. The repository includes preliminary metrics from 35 runs.
+I built a [React video player](https://github.com/Belboy47/video-streaming-project/blob/39e72e60c9c942c0b9b02f486b65c04064f0d4cc/frontend/src/App.jsx) and a C++ HTTP server, then used Linux traffic control to study how competing applications affect playback.
+
+In five 120-second runs with a second video player and two browser workloads sharing a 16 Mbps link, **none of the runs stalled**. Yet time at 1080p ranged from 0 to 67.93 seconds. Counting stalls alone would have missed that variation. I published [configurations and measurements from 35 runs](https://github.com/Belboy47/video-streaming-project/tree/main/research/experiments).
+
+### [Better Remote Commander](https://github.com/Belboy47/better-remote-commander)
+
+I maintain a derivative of [shahidx0x’s remote administration tool](https://github.com/shahidx0x/better-remote-commander). I use it to inspect services and troubleshoot Windows and Linux machines. When two agents kept reconnecting under the same device identity, I worked on [per-device locking, stale lock recovery and retry timing in v3.1.4](https://github.com/Belboy47/better-remote-commander/releases/tag/v3.1.4).
 
 ### [HAProxy L4 Manager](https://github.com/Belboy47/haproxy-l4-manager)
 
-An interactive command-line tool I built to manage TCP forwarding on Linux, configure failover backends and inspect live socket statistics.
-
-## What I want to explore next
-
-**Seamless Modular Hub (SMH)** is my proposed next step from BRC. I want developers to be able to add capabilities such as screen interaction through plugins that share the same connection and permission management.
-
-I'd like to measure how much work it takes to add a new capability and how easily users can review, interrupt and recover an automated task.
+I built a Bash tool for configuring TCP forwarding and failover on Linux and checking live connection statistics from the terminal.
 
 <details>
 <summary>Earlier projects and learning experiments</summary>
